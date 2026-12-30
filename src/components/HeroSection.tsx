@@ -23,16 +23,14 @@ export default function HeroSection() {
         </div>
 
         <h1 className="font-editorial text-[clamp(48px,7vw,88px)] leading-[1.05] font-normal text-charcoal mb-8">
-          I turn words{" "}
-          <span className="italic text-accent">into action.</span>
+          Tina Brenkus
         </h1>
 
         <p className="text-xl leading-[1.7] text-med max-w-[640px] mb-12 font-body font-light">
-          Senior writer with 8+ years building brand voices and content for
-          real estate, trade, and consumer companies, after a decade writing
-          for live television. I interview the experts, find the story, and
-          write it for the people who need it, across web, email, social, and
-          long-form.
+          Senior writer with 8+ years building brand voice and content for
+          real estate, retail, hospitality, and entertainment. I interview the
+          experts, find the story, and write it for the people who need it,
+          across web, email, social, and long-form.
         </p>
 
         <div className="flex gap-4 flex-wrap">
