@@ -44,8 +44,8 @@ export default function ContactSection() {
           Let&rsquo;s build <span className="italic">something.</span>
         </h2>
         <p className="text-lg text-med mb-12 font-body font-light leading-relaxed">
-          Whether you need a brand writer, a content strategist, or someone who
-          can do both and ship the website — I&rsquo;d love to hear from you.
+          Whether you need a brand writer, a content writer, or someone who
+          can do both, I&rsquo;d love to hear from you.
         </p>
 
         <form onSubmit={handleSubmit} className="flex flex-col gap-5">
@@ -127,11 +127,6 @@ export default function ContactSection() {
               label: "Phone",
               value: "310-867-3732",
               href: "tel:3108673732",
-            },
-            {
-              label: "GitHub",
-              value: "github.com/TinaBrenkus",
-              href: "https://github.com/TinaBrenkus",
             },
             {
               label: "LinkedIn",

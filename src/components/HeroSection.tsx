@@ -19,34 +19,34 @@ export default function HeroSection() {
 
       <div className="max-w-[900px] relative z-10">
         <div className="font-body text-[13px] tracking-[4px] uppercase text-accent mb-6 font-semibold">
-          Writer &middot; Builder &middot; AI Native
+          Senior Writer &middot; Brand &middot; B2B &amp; B2C
         </div>
 
         <h1 className="font-editorial text-[clamp(48px,7vw,88px)] leading-[1.05] font-normal text-charcoal mb-8">
-          I write for brands{" "}
-          <span className="italic text-accent">
-            and build content with AI.
-          </span>
+          I turn words{" "}
+          <span className="italic text-accent">into action.</span>
         </h1>
 
         <p className="text-xl leading-[1.7] text-med max-w-[640px] mb-12 font-body font-light">
-          Senior copywriter with 8+ years of brand campaign experience across
-          social, digital, video, email, and experiential. I also build
-          websites, graphics, and digital content using Claude Code.
+          Senior writer with 8+ years building brand voices and content for
+          real estate, trade, and consumer companies, after a decade writing
+          for live television. I interview the experts, find the story, and
+          write it for the people who need it, across web, email, social, and
+          long-form.
         </p>
 
         <div className="flex gap-4 flex-wrap">
           <a
-            href="#writing"
+            href="#work"
             className="bg-accent text-white px-8 py-3.5 text-sm font-body tracking-[2px] uppercase font-semibold transition-all duration-300 hover:opacity-90 inline-block"
           >
-            See My Writing
+            See the Work
           </a>
           <a
-            href="#projects"
+            href="#process"
             className="bg-transparent text-dark border border-dark/25 px-8 py-3.5 text-sm font-body tracking-[2px] uppercase font-medium transition-all duration-300 hover:border-dark/50 inline-block"
           >
-            See What I&rsquo;ve Built
+            How I Use AI
           </a>
         </div>
       </div>

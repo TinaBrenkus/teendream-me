@@ -1,7 +1,8 @@
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import FeaturedWorkSection from "@/components/FeaturedWorkSection";
-import ProjectsSection from "@/components/ProjectsSection";
+import LongFormSection from "@/components/LongFormSection";
+import ProcessSection from "@/components/ProcessSection";
 import WritingSection from "@/components/WritingSection";
 import AboutSection from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
@@ -16,8 +17,9 @@ export default function Home() {
       <main>
         <HeroSection />
         <FeaturedWorkSection />
+        <LongFormSection />
         <WritingSection />
-        <ProjectsSection />
+        <ProcessSection />
         <AboutSection />
         <ContactSection />
       </main>
