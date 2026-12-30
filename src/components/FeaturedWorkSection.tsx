@@ -19,6 +19,7 @@ const FEATURED_WORK = [
   },
   {
     name: "Dallas Market Center",
+    hidden: true, // hidden from the home page, not deleted
     slug: "dallas-market-center",
     label: "B2B Trade Content",
     description:
@@ -47,6 +48,7 @@ const FEATURED_WORK = [
   },
   {
     name: "Women\u2019s Wear Daily",
+    hidden: true, // hidden from the home page, not deleted
     slug: "wwd",
     label: "Ad Copy + Editorial",
     description:
@@ -93,21 +95,14 @@ export default function FeaturedWorkSection() {
   return (
     <section id="work" className="py-24 px-6 md:px-10 bg-cream">
       <div className="max-w-[1100px] mx-auto">
-        <div className="font-body text-[13px] tracking-[3px] uppercase text-accent mb-4 font-semibold">
+        <div className="font-body text-[13px] tracking-[3px] uppercase text-accent mb-10 font-semibold">
           Featured Work
         </div>
-        <h2 className="font-editorial text-[clamp(36px,5vw,56px)] font-normal leading-[1.1] text-charcoal mb-6">
-          Writing that earns{" "}
-          <span className="italic text-light">trust.</span>
-        </h2>
-        <p className="text-lg text-med mb-14 font-body font-light leading-relaxed max-w-[640px]">
-          A housing report picked up by national press. Trade campaigns for
-          10,000 brands. A newsletter for a million subscribers. Here&rsquo;s
-          a look at the work.
-        </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {FEATURED_WORK.map((project) => {
+          {FEATURED_WORK.filter(
+            (project) => !("hidden" in project && project.hidden)
+          ).map((project) => {
             const href =
               project.href ||
               (project.slug ? `/writing/${project.slug}` : "#");

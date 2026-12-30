@@ -9,9 +9,10 @@ interface WritingProject {
   role: string;
   description: string;
   tags: string[];
+  hidden?: boolean; // hidden from the home page, not deleted
 }
 
-const WRITING_PROJECTS: WritingProject[] = [
+const ALL_WRITING_PROJECTS: WritingProject[] = [
   {
     name: "New Western",
     slug: "new-western",
@@ -23,6 +24,7 @@ const WRITING_PROJECTS: WritingProject[] = [
   {
     name: "Dallas Market Center",
     slug: "dallas-market-center",
+    hidden: true,
     role: "Director of Content | 2019–2020",
     description:
       "Content strategy for 10,000+ brands across home, fashion, lighting, food, and interior design. Campaigns across email, social, video, magazine, event signage.",
@@ -47,6 +49,7 @@ const WRITING_PROJECTS: WritingProject[] = [
   {
     name: "Women's Wear Daily",
     slug: "wwd",
+    hidden: true,
     role: "Freelance Copywriter",
     description:
       "High-conversion Facebook ad copy and premium subscriber email content for fashion's leading trade publication, including a multi-part retrospective series.",
@@ -85,6 +88,8 @@ const WRITING_PROJECTS: WritingProject[] = [
     tags: ["Naming", "Brand Voice", "Web Copy"],
   },
 ];
+
+const WRITING_PROJECTS = ALL_WRITING_PROJECTS.filter((p) => !p.hidden);
 
 export default function WritingSection() {
   const [hoveredProject, setHoveredProject] = useState<number | null>(null);
