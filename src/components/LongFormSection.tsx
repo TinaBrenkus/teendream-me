@@ -24,6 +24,22 @@ const LONG_FORM = [
     href: "https://www.biggerpockets.com/blog/what-lawmakers-can-do-to-spur-housing-growth-and-help-investors",
   },
   {
+    type: "SEO Blog",
+    title: "Team-Building Ideas for Your Corporate Retreat in the Texas Hill Country",
+    client: "Horseshoe Bay Resort",
+    description:
+      "A search-driven guide for corporate meeting planners: 21 activities, a sample two-night agenda, and answers to the questions planners ask before they book.",
+    href: "https://www.hsbresort.com/blog/team-building-ideas-for-your-corporate-retreat-in-the-texas-hill-country/",
+  },
+  {
+    type: "SEO Blog",
+    title: "How to Get to Horseshoe Bay, Texas: Airports, Driving Routes & Travel Tips",
+    client: "Horseshoe Bay Resort",
+    description:
+      "A search-driven travel guide with driving routes from three cities, airport options, step-by-step directions, and FAQs for first-time visitors.",
+    href: "https://www.hsbresort.com/blog/how-to-get-to-horseshoe-bay-texas-airports-driving-routes-travel-tips/",
+  },
+  {
     type: "Interview + Script",
     title: "The Investor Story",
     client: "New Western",
@@ -37,17 +53,9 @@ export default function LongFormSection() {
   return (
     <section id="long-form" className="py-24 px-6 md:px-10 bg-linen">
       <div className="max-w-[1100px] mx-auto">
-        <div className="font-body text-[13px] tracking-[3px] uppercase text-accent mb-4 font-semibold">
+        <div className="font-body text-[13px] tracking-[3px] uppercase text-accent mb-10 font-semibold">
           Long-Form &amp; Thought Leadership
         </div>
-        <h2 className="font-editorial text-[clamp(36px,5vw,56px)] font-normal leading-[1.1] text-charcoal mb-6">
-          Start with an expert.{" "}
-          <span className="italic text-light">End with a story.</span>
-        </h2>
-        <p className="text-lg text-med mb-14 font-body font-light leading-relaxed max-w-[640px]">
-          Reports, articles, and interviews that take technical subjects and
-          make them clear for the people who need to act on them.
-        </p>
 
         <div className="flex flex-col">
           {LONG_FORM.map((piece) => (
