@@ -19,14 +19,12 @@ export default function HeroSection() {
 
       <div className="max-w-[900px] relative z-10">
         <div className="font-body text-[13px] tracking-[4px] uppercase text-accent mb-6 font-semibold">
-          Senior Writer &middot; Brand &middot; B2B Content
+          Senior Writer &middot; Brand &middot; B2B &amp; B2C
         </div>
 
         <h1 className="font-editorial text-[clamp(48px,7vw,88px)] leading-[1.05] font-normal text-charcoal mb-8">
-          I make complicated work{" "}
-          <span className="italic text-accent">
-            clear, credible, and worth reading.
-          </span>
+          I turn words{" "}
+          <span className="italic text-accent">into action.</span>
         </h1>
 
         <p className="text-xl leading-[1.7] text-med max-w-[640px] mb-12 font-body font-light">
