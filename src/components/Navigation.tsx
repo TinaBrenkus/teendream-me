@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
-const NAV_ITEMS = ["Writing", "Projects", "About", "Contact"];
+const NAV_ITEMS = ["Work", "Writing", "Process", "About", "Contact"];
 
 export default function Navigation() {
   const [activeSection, setActiveSection] = useState("");

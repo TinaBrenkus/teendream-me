@@ -4,20 +4,19 @@ export default function StructuredData() {
     "@type": "Person",
     name: "Tina Brenkus",
     url: "https://teendream.me",
-    jobTitle: "Writer & AI Builder",
+    jobTitle: "Senior Writer",
     description:
-      "20 years of professional writing meets AI-native development. Portfolio of brand campaigns, editorial work, and 7 websites built with Claude Code.",
+      "Senior writer for brand and B2B content. Brand voice, thought leadership, long-form, email, and campaigns for real estate, trade, and consumer companies.",
     sameAs: [
-      "https://github.com/TinaBrenkus",
       "https://linkedin.com/in/tinabrenkus",
     ],
     knowsAbout: [
       "Copywriting",
       "Brand Strategy",
       "Content Marketing",
-      "AI Development",
-      "Web Development",
-      "Next.js",
+      "B2B Content",
+      "Thought Leadership",
+      "Real Estate",
     ],
   };
 
@@ -27,7 +26,7 @@ export default function StructuredData() {
     name: "TeenDream",
     url: "https://teendream.me",
     description:
-      "Portfolio of Tina Brenkus — Writer & AI Builder",
+      "Portfolio of Tina Brenkus — Senior Writer",
     author: {
       "@type": "Person",
       name: "Tina Brenkus",

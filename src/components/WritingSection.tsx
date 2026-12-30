@@ -13,14 +13,6 @@ interface WritingProject {
 
 const WRITING_PROJECTS: WritingProject[] = [
   {
-    name: "Contrarian Thinking",
-    slug: "contrarian-thinking",
-    role: "Senior Newsletter Writer (Contract)",
-    description:
-      "Welcome newsletter and content strategy for AI Money, a new newsletter from Contrarian Thinking (Codie Sanchez). AI-focused content for 1M+ subscriber ecosystem.",
-    tags: ["Newsletter", "Brand Voice", "AI Content", "Editorial Strategy"],
-  },
-  {
     name: "New Western",
     slug: "new-western",
     role: "Senior Copywriter | 2022–2025",
@@ -37,20 +29,12 @@ const WRITING_PROJECTS: WritingProject[] = [
     tags: ["Content Strategy", "Video", "Events", "Multi-Channel"],
   },
   {
-    name: "E! Networks",
-    slug: "e-networks",
-    role: "Senior Writer + Content Producer",
+    name: "Contrarian Thinking",
+    slug: "contrarian-thinking",
+    role: "Senior Newsletter Writer (Contract)",
     description:
-      "Daily scripts for Daily Pop. 26-episode Fashion Week franchise for broadcast and digital. Brand integrations, social content.",
-    tags: ["Video", "Scripts", "Broadcast", "Social", "Fashion"],
-  },
-  {
-    name: "Women's Wear Daily",
-    slug: "wwd",
-    role: "Freelance Copywriter",
-    description:
-      "High-conversion Facebook ad copy and premium subscriber email content for fashion's leading trade publication, including a multi-part retrospective series.",
-    tags: ["Ad Copy", "Email", "Subscriber Content", "Editorial", "Fashion"],
+      "Welcome newsletter and content strategy for AI Money, a new newsletter from Contrarian Thinking (Codie Sanchez). AI-focused content for 1M+ subscriber ecosystem.",
+    tags: ["Newsletter", "Brand Voice", "AI Content", "Editorial Strategy"],
   },
   {
     name: "Authoritive",
@@ -61,12 +45,20 @@ const WRITING_PROJECTS: WritingProject[] = [
     tags: ["Landing Pages", "Email", "Launch Campaigns", "Social"],
   },
   {
-    name: "Built in Texas Co.",
-    slug: "built-in-texas-co",
-    role: "Founder & Creator",
+    name: "Women's Wear Daily",
+    slug: "wwd",
+    role: "Freelance Copywriter",
     description:
-      "Digital wall art combining humor, Texas charm, and wordplay. Full creative — ideas, copy, design, mockups, SEO, and Etsy shop management.",
-    tags: ["Product Copy", "Humor", "Etsy", "Creative"],
+      "High-conversion Facebook ad copy and premium subscriber email content for fashion's leading trade publication, including a multi-part retrospective series.",
+    tags: ["Ad Copy", "Email", "Subscriber Content", "Editorial", "Fashion"],
+  },
+  {
+    name: "E! Networks",
+    slug: "e-networks",
+    role: "Senior Writer + Content Producer",
+    description:
+      "Daily scripts for Daily Pop. 26-episode Fashion Week franchise for broadcast and digital. Brand integrations, social content.",
+    tags: ["Video", "Scripts", "Broadcast", "Social", "Fashion"],
   },
   {
     name: "Cooler Rest",
@@ -77,20 +69,20 @@ const WRITING_PROJECTS: WritingProject[] = [
     tags: ["Product Launch", "Brand Voice", "Email", "Social"],
   },
   {
-    name: "Beach Box",
-    slug: "beach-box",
-    role: "In-House Agency Copywriter",
-    description:
-      "Brainstormed a new name, origin story, and website copy for a vacation rental brand.",
-    tags: ["Naming", "Brand Voice", "Web Copy"],
-  },
-  {
     name: "Ranch Hand",
     slug: "ranch-hand",
     role: "In-House Copywriter",
     description:
       "Brand voice development for a Texas-based truck grille guard manufacturer. Taglines, web copy, product descriptions, PR, and live event activation at SEMA.",
     tags: ["Brand Voice", "Events", "Product Copy", "PR"],
+  },
+  {
+    name: "Beach Box",
+    slug: "beach-box",
+    role: "In-House Agency Copywriter",
+    description:
+      "Brainstormed a new name, origin story, and website copy for a vacation rental brand.",
+    tags: ["Naming", "Brand Voice", "Web Copy"],
   },
 ];
 
@@ -104,8 +96,8 @@ export default function WritingSection() {
           Writing &amp; Campaigns
         </div>
         <p className="text-lg text-med max-w-[600px] mb-16 font-body font-light leading-relaxed">
-          Brand voice, campaign copy, and content strategy for lifestyle,
-          entertainment, hospitality, and consumer brands.
+          Brand voice, campaigns, and content for real estate, trade, media,
+          and consumer brands.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

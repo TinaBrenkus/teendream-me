@@ -4,60 +4,46 @@ import Image from "next/image";
 
 const FEATURED_WORK = [
   {
-    name: "Contrarian Thinking",
-    slug: "contrarian-thinking",
-    label: "Newsletter Writing",
-    description:
-      "Welcome newsletter for Codie Sanchez\u2019s AI Money publication reaching 1M+ subscribers.",
-    image: null,
-    imageStyle: undefined as string | undefined,
-    bgColor: undefined as string | undefined,
-    gradient: "from-[#E07A3A] to-[#c96425]",
-    textColor: "text-white",
-    span: "md:col-span-2",
-    href: undefined as string | undefined,
-  },
-  {
-    name: "HeyFarmer.farm",
-    slug: null,
-    href: "https://www.heyfarmer.farm",
-    label: "Website + Brand",
-    description:
-      "Built the website, brand voice, and content for a North Texas farm-to-table marketplace.",
-    image: "/images/portfolio/heyfarmer-logo.png",
-    imageStyle: "contain",
-    bgColor: "#f0e8d8",
-    gradient: undefined as string | undefined,
-    textColor: undefined as string | undefined,
-    span: "",
-  },
-  {
-    name: "Cooler Rest",
-    slug: "cooler-rest",
-    label: "Product Launch",
-    description:
-      "Named the products, wrote the origin story, and launched the entire brand for this outdoor cooler accessory.",
-    image: "/images/portfolio/CoolerRestWebsiteHeader.avif",
-    imageStyle: undefined as string | undefined,
-    bgColor: undefined as string | undefined,
-    gradient: undefined as string | undefined,
-    textColor: undefined as string | undefined,
-    span: "",
-    href: undefined as string | undefined,
-  },
-  {
     name: "New Western",
     slug: "new-western",
-    label: "Brand Copywriting",
+    label: "Brand Voice + Thought Leadership",
     description:
-      "First-ever copywriter for this national real estate marketplace. Built the brand voice from scratch across every channel.",
+      "First-ever copywriter for this national real estate marketplace. Built the brand voice from scratch, launched a housing report that earned national press, and ghostwrote articles published by Nasdaq and BiggerPockets.",
     image: "/images/portfolio/FlipSideReport.avif",
     imageStyle: undefined as string | undefined,
     bgColor: undefined as string | undefined,
     gradient: undefined as string | undefined,
     textColor: undefined as string | undefined,
+    span: "md:col-span-2",
+    href: undefined as string | undefined,
+  },
+  {
+    name: "Dallas Market Center",
+    slug: "dallas-market-center",
+    label: "B2B Trade Content",
+    description:
+      "Content for one of the largest wholesale marketplaces in the world, written for two audiences: the retailers who buy and the brands who exhibit.",
+    image: "/images/portfolio/YallWallDallasMarketCenter.avif",
+    imageStyle: undefined as string | undefined,
+    bgColor: undefined as string | undefined,
+    gradient: undefined as string | undefined,
+    textColor: undefined as string | undefined,
     span: "",
     href: undefined as string | undefined,
+  },
+  {
+    name: "Renolite Plus",
+    slug: null,
+    href: "https://www.renoliteplus.com",
+    label: "Site Copy + SEO Blog",
+    description:
+      "Site copy and an SEO blog for a residential remodeling contractor, written to turn searches into project leads.",
+    image: null,
+    imageStyle: undefined as string | undefined,
+    bgColor: undefined as string | undefined,
+    gradient: "from-[#3D3029] to-[#2D1F14]",
+    textColor: "text-white",
+    span: "",
   },
   {
     name: "Women\u2019s Wear Daily",
@@ -74,16 +60,30 @@ const FEATURED_WORK = [
     href: undefined as string | undefined,
   },
   {
-    name: "Built in Texas Co.",
-    slug: "built-in-texas-co",
-    label: "Etsy Shop",
+    name: "Authoritive",
+    slug: "authoritive",
+    label: "Landing Pages + Email Sequences",
     description:
-      "My own digital wall art shop \u2014 humor, Texas charm, and wordplay. I do the whole shebang.",
-    image: "/images/portfolio/BuiltInTXCOEtsyBanner.jpg",
-    imageStyle: undefined as string | undefined,
-    bgColor: undefined as string | undefined,
+      "Launch campaigns, landing pages, and sales email sequences for courses by bestselling nonfiction authors.",
+    image: "/images/portfolio/Authoritivelogo.avif",
+    imageStyle: "contain",
+    bgColor: "#f0e8d8",
     gradient: undefined as string | undefined,
     textColor: undefined as string | undefined,
+    span: "",
+    href: undefined as string | undefined,
+  },
+  {
+    name: "Contrarian Thinking",
+    slug: "contrarian-thinking",
+    label: "Newsletter Writing",
+    description:
+      "Welcome newsletter for Codie Sanchez\u2019s AI Money publication reaching 1M+ subscribers.",
+    image: null,
+    imageStyle: undefined as string | undefined,
+    bgColor: undefined as string | undefined,
+    gradient: "from-[#E07A3A] to-[#c96425]",
+    textColor: "text-white",
     span: "md:col-span-2",
     href: undefined as string | undefined,
   },
@@ -97,12 +97,13 @@ export default function FeaturedWorkSection() {
           Featured Work
         </div>
         <h2 className="font-editorial text-[clamp(36px,5vw,56px)] font-normal leading-[1.1] text-charcoal mb-6">
-          Writing that builds{" "}
-          <span className="italic text-light">brands.</span>
+          Writing that earns{" "}
+          <span className="italic text-light">trust.</span>
         </h2>
         <p className="text-lg text-med mb-14 font-body font-light leading-relaxed max-w-[640px]">
-          From newsletters reaching a million subscribers to naming products in
-          small-town Texas &mdash; here&rsquo;s a look at what I do.
+          A housing report picked up by national press. Trade campaigns for
+          10,000 brands. A newsletter for a million subscribers. Here&rsquo;s
+          a look at the work.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -157,7 +158,7 @@ export default function FeaturedWorkSection() {
                       fill
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/65 to-black/25" />
                     <div className="absolute bottom-0 left-0 right-0 p-7">
                       <span className="text-[11px] tracking-[2px] uppercase font-body font-semibold text-white/70 mb-2 block">
                         {project.label}

@@ -3,22 +3,22 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://teendream.me"),
-  title: "Tina Brenkus — Writer & AI Builder",
+  title: "Tina Brenkus — Senior Writer",
   description:
-    "20 years of professional writing meets AI-native development. Portfolio of brand campaigns, editorial work, and 7 websites built with Claude Code.",
+    "Senior writer for brand and B2B content. Brand voice, thought leadership, long-form, email, and campaigns for real estate, trade, and consumer companies.",
   openGraph: {
-    title: "Tina Brenkus — Writer & AI Builder",
+    title: "Tina Brenkus — Senior Writer",
     description:
-      "20 years of professional writing meets AI-native development. Portfolio of brand campaigns, editorial work, and 7 websites built with Claude Code.",
+      "Senior writer for brand and B2B content. Brand voice, thought leadership, long-form, email, and campaigns for real estate, trade, and consumer companies.",
     type: "website",
     siteName: "TeenDream",
     url: "https://teendream.me",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tina Brenkus — Writer & AI Builder",
+    title: "Tina Brenkus — Senior Writer",
     description:
-      "20 years of professional writing meets AI-native development. Portfolio of brand campaigns, editorial work, and 7 websites built with Claude Code.",
+      "Senior writer for brand and B2B content. Brand voice, thought leadership, long-form, email, and campaigns for real estate, trade, and consumer companies.",
   },
 };
 
